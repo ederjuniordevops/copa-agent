@@ -1,0 +1,12 @@
+# Modelo e dados
+numpy
+pandas
+scipy
+
+# API
+fastapi
+uvicorn[standard]
+
+# Agente ADK + tools
+google-adk
+requests

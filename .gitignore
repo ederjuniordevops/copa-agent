@@ -1,0 +1,25 @@
+# Ambiente
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Variáveis de ambiente (NUNCA commitar)
+.env
+
+# Modelo treinado (grande, regenerável)
+modelo.pkl
+modelo01.pkl
+
+# ADK
+copa_agent/.adk/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
